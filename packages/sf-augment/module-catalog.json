@@ -1,0 +1,246 @@
+{
+  "package": "sf-augment",
+  "modules": [
+    {
+      "file": "browser-capture-aura-errors.js",
+      "id": "sf-augment.browser-capture-aura-errors",
+      "summary": "Capture and report Aura errors from a browser page",
+      "category": "browser",
+      "exports": [
+        "captureAuraErrors"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "browser-capture-diagnostics.js",
+      "id": "sf-augment.browser-capture-diagnostics",
+      "summary": "Capture browser diagnostics and runtime errors",
+      "category": "browser",
+      "exports": [
+        "captureBrowserDiagnostics"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "collect-apex-logs.js",
+      "id": "sf-augment.collect-apex-logs",
+      "summary": "Collect Apex debug logs from a Salesforce org",
+      "category": "salesforce",
+      "exports": [
+        "collectApexLogs"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "deploy-metadata.js",
+      "id": "sf-augment.deploy-metadata",
+      "summary": "Deploy Salesforce metadata using the Salesforce CLI",
+      "category": "salesforce",
+      "exports": [
+        "deployMetadata"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "enable-apex-trace.js",
+      "id": "sf-augment.enable-apex-trace",
+      "summary": "Enable Apex debug trace for a Salesforce user",
+      "category": "salesforce",
+      "exports": [
+        "enableApexTrace"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "list-tracked-files.js",
+      "id": "sf-augment.list-tracked-files",
+      "summary": "List tracked project files under a configured repository root",
+      "category": "filesystem",
+      "exports": [
+        "listTrackedFiles"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "resolve-apex-test-selection.js",
+      "id": "sf-augment.resolve-apex-test-selection",
+      "summary": "Resolve the Apex test selection for a Salesforce operation",
+      "category": "salesforce",
+      "exports": [
+        "resolveApexTestSelection"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "resolve-manifest-path.js",
+      "id": "sf-augment.resolve-manifest-path",
+      "summary": "Resolve a safe Salesforce manifest path",
+      "category": "salesforce",
+      "exports": [
+        "resolveManifestPath"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "resolve-metadata-paths.js",
+      "id": "sf-augment.resolve-metadata-paths",
+      "summary": "Resolve selected Salesforce metadata paths",
+      "category": "salesforce",
+      "exports": [
+        "splitSelections",
+        "resolveMetadataPaths"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "resolve-retrieve-selection.js",
+      "id": "sf-augment.resolve-retrieve-selection",
+      "summary": "Resolve the Salesforce metadata retrieval selection",
+      "category": "salesforce",
+      "exports": [
+        "resolveRetrieveSelection"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "retrieve-metadata.js",
+      "id": "sf-augment.retrieve-metadata",
+      "summary": "Retrieve Salesforce metadata using the Salesforce CLI",
+      "category": "salesforce",
+      "exports": [
+        "retrieveMetadata"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "run-apex-tests.js",
+      "id": "sf-augment.run-apex-tests",
+      "summary": "Run selected Apex tests in a Salesforce org",
+      "category": "salesforce",
+      "exports": [
+        "runApexTests"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "run-browser-scenarios.js",
+      "id": "sf-augment.run-browser-scenarios",
+      "summary": "Execute selected browser automation files and collect evidence",
+      "category": "browser",
+      "exports": [
+        "runBrowserScenarios"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-extract-frontdoor-url.js",
+      "id": "sf-augment.sf-extract-frontdoor-url",
+      "summary": "Extract a Salesforce frontdoor URL from CLI output",
+      "category": "salesforce",
+      "exports": [
+        "extractFrontdoorUrl"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-get-frontdoor-url.js",
+      "id": "sf-augment.sf-get-frontdoor-url",
+      "summary": "Get a Salesforce frontdoor URL for an authenticated org",
+      "category": "salesforce",
+      "exports": [
+        "getFrontdoorUrl"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-login-with-jwt.js",
+      "id": "sf-augment.sf-login-with-jwt",
+      "summary": "Authenticate to a Salesforce org using JWT credentials",
+      "category": "salesforce",
+      "exports": [
+        "loginWithJwt"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-open-lightning-tab.js",
+      "id": "sf-augment.sf-open-lightning-tab",
+      "summary": "Open a Lightning tab in an authenticated Salesforce browser session",
+      "category": "browser",
+      "exports": [
+        "openLightningTab"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-query-big-object.js",
+      "id": "sf-augment.sf-query-big-object",
+      "summary": "Query a Salesforce Big Object",
+      "category": "salesforce",
+      "exports": [
+        "queryBigObject"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "sf-run-cli.js",
+      "id": "sf-augment.sf-run-cli",
+      "summary": "Run a Salesforce CLI command with normalized results",
+      "category": "salesforce",
+      "exports": [
+        "runSalesforceCli"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    },
+    {
+      "file": "write-github-summary.js",
+      "id": "sf-augment.write-github-summary",
+      "summary": "Append a formatted summary to the GitHub Actions job summary",
+      "category": "github",
+      "exports": [
+        "writeGitHubSummary"
+      ],
+      "inputs": "Defined by the exported function signature.",
+      "outputs": "Defined by the exported function result.",
+      "sideEffects": "context-dependent"
+    }
+  ]
+}

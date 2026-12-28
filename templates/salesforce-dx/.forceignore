@@ -1,0 +1,8 @@
+.sf/
+.sfdx/
+.sfdx-hardis/
+node_modules/
+coverage/
+artifacts/
+.env
+.env.*

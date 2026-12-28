@@ -1,0 +1,17 @@
+{
+  "name": "sf-augment",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test tests/unit/*.test.js",
+    "catalog:generate": "node scripts/generate-module-catalog.js",
+    "catalog:check": "node scripts/generate-module-catalog.js --check"
+  }
+}
