@@ -1,23 +1,46 @@
 # Salesforce Workspace Kit
 
-An agent-operable Salesforce DX workspace foundation for creating, developing, validating and maintaining Salesforce projects (including force-app) with minimal routine user intervention.
+An agent-operable Salesforce DX workspace foundation for creating, developing, validating and maintaining Salesforce projects (`force-app`) with minimal routine user intervention.
 
-This repository is the toolkit and project bootstrap, not a replacement for Salesforce CLI. It composes proven tools and reusable automation so a ChatGPT session can inspect a project, make changes, run checks, retrieve/deploy metadata when authorized, and report exact outcomes through GitHub.
+The kit composes Salesforce CLI, extracted generic Salesforce helpers and GitHub automation. It is not a replacement CLI or a parallel Salesforce platform.
 
-## Design
+## Quick start
 
-- [Architecture](docs/ARCHITECTURE.md) — boundaries, tool reuse, security and workflow model.
-- [Implementation plan](docs/IMPLEMENTATION_PLAN.md) — phased delivery, extraction inventory and acceptance checklist.
+Requirements: Node.js 20+, npm and Salesforce CLI (`sf`) available on PATH.
 
-## Core principles
+```bash
+npm ci
+npm test
+npm run catalog:check
+npm run project:validate
+npm run project:create -- --name MySalesforceProject --output-dir ../
+```
 
-1. Salesforce CLI is authoritative for project, org, metadata, Apex, test, package and deployment operations.
-2. Reuse before writing. Extract and adapt application-independent mechanisms from sf-augment, developed alongside HousieSalesforce.
-3. JSforce is an optimization adapter for direct Salesforce API operations where it materially improves speed or ergonomics.
-4. Keep generated Salesforce projects clean. Product metadata belongs in force-app; reusable agent tooling and workflow integration belong outside it.
-5. Make routine inspect/test/retrieve/validate operations non-interactive. Gate destructive or Production-impacting actions through explicit policy and protected environments.
-6. GitHub is the source of truth. Work on branches and PRs, execute commands against an exact revision, and report evidence.
+The bootstrap delegates project generation to `sf project generate`, then provisions:
+- standard Salesforce DX `force-app/`, project config and manifest;
+- an agent-facing `AGENTS.md` operating contract;
+- the reusable `sf-augment` package under `.workspace-kit/`;
+- npm scripts and a local file dependency;
+- an npm lockfile and installed dependencies.
 
-## Status
+## Architecture and delivery
 
-This PR records the design and implementation plan. It does not yet migrate source modules, add dependencies, or add executable workflows. See docs/IMPLEMENTATION_PLAN.md and the PR description for delivery status.
+- [Architecture](docs/ARCHITECTURE.md)
+- [Implementation plan and checklist](docs/IMPLEMENTATION_PLAN.md)
+- [sf-augment extraction provenance](packages/sf-augment/UPSTREAM.md)
+
+## GitHub command workflow
+
+Comment on a pull request with `npm run <declared-script>` to run the exact PR head code. Only repository owners, members and collaborators are accepted by Creator Workspace's trusted resolver. The execution job is tokenless and receives no Salesforce credentials.
+
+Use `workflow_dispatch` only on `main`; it executes the main revision, not a PR head. Both entry paths reuse `quriospace/creator-workspace/.github/workflows/run-npm-command.yml@main`. The caller's separate publisher job alone has `pull-requests: write`.
+
+This workflow is for routine npm checks. It is not a Salesforce deployment authorization mechanism.
+
+## Reuse policy
+
+- Salesforce CLI owns project, org, metadata, Apex, test, package and deployment semantics.
+- `sf-augment` contains application-independent wrappers and utilities extracted from its standalone upstream repository.
+- JSforce is not included by default. Add it only for a benchmarked direct API fast path that shares the CLI org identity.
+- Housie-specific code, configuration, metadata and business scenarios are excluded.
+- Production and destructive operations require a separately protected workflow and explicit authorization.

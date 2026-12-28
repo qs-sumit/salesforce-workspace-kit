@@ -1,0 +1,19 @@
+{
+  "name": "salesforce-workspace-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "packages/sf-augment"
+  ],
+  "scripts": {
+    "test": "npm run test --workspace=sf-augment",
+    "catalog:check": "npm run catalog:check --workspace=sf-augment",
+    "catalog:generate": "npm run catalog:generate --workspace=sf-augment",
+    "project:create": "node scripts/create-project.mjs",
+    "project:validate": "node scripts/validate-project-template.mjs"
+  }
+}

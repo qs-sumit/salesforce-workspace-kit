@@ -1,0 +1,29 @@
+{
+  "description": "Generic Salesforce action files that must remain unchanged on feature refs used by privileged workflows.",
+  "files": [
+    "workflow-protected-files.json",
+    "package.json",
+    "config/defaults.js",
+    "config/resolve-config.js",
+    "config/validate-config.js",
+    "src/index.js",
+    "src/deploy-metadata.js",
+    "src/enable-apex-trace.js",
+    "src/retrieve-metadata.js",
+    "src/resolve-manifest-path.js",
+    "src/resolve-metadata-paths.js",
+    "src/resolve-retrieve-selection.js",
+    "src/run-apex-tests.js",
+    "src/run-browser-scenarios.js",
+    "src/sf-login-with-jwt.js",
+    "src/sf-get-frontdoor-url.js",
+    "src/sf-run-cli.js",
+    "src/collect-apex-logs.js",
+    "src/resolve-apex-test-selection.js",
+    "src/sf-extract-frontdoor-url.js",
+    "src/sf-open-lightning-tab.js",
+    "src/sf-query-big-object.js",
+    "src/list-tracked-files.js",
+    "src/write-github-summary.js"
+  ]
+}
